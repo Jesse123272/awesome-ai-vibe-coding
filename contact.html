@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact BrightPath Academy in East Legon, Accra. Get in touch for enquiries, campus tours, or visit us today.">
+    <title>Contact Us - BrightPath Academy | Get in Touch</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <div class="logo">BP</div>
+                <div class="school-name">BrightPath Academy</div>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="programmes.html" class="nav-link">Programmes</a></li>
+                <li><a href="admissions.html" class="nav-link">Admissions</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="admissions.html" class="btn btn-primary">Apply Now</a></li>
+            </ul>
+            
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+    
+    <!-- Page Header -->
+    <section class="page-header" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 80px 0 60px; text-align: center;">
+        <div class="container">
+            <h1 class="fade-in-up" style="color: var(--white); margin-bottom: 15px;">Contact Us</h1>
+            <p class="fade-in-up" style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+                We'd love to hear from you. Get in touch with our team for enquiries, campus tours, or any questions about BrightPath Academy.
+            </p>
+        </div>
+    </section>
+
+    
+    <!-- Contact Info Cards Section -->
+    <section class="contact-cards bg-cream">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="card fade-in-up" style="text-align: center;">
+                    <div class="card-icon">📍</div>
+                    <h4 class="card-title">Visit Us</h4>
+                    <p class="card-description">
+                        BrightPath Academy<br>
+                        East Legon, Accra<br>
+                        Ghana
+                    </p>
+                </div>
+                
+                <div class="card fade-in-up" style="animation-delay: 0.1s; text-align: center;">
+                    <div class="card-icon">📞</div>
+                    <h4 class="card-title">Call Us</h4>
+                    <p class="card-description">
+                        Main Office: <a href="tel:+233301234567" style="color: var(--gold); font-weight: 600;">+233 30 123 4567</a><br>
+                        Admissions: <a href="tel:+233301234568" style="color: var(--gold); font-weight: 600;">+233 30 123 4568</a><br>
+                        WhatsApp: <a href="https://wa.me/233301234567" style="color: var(--gold); font-weight: 600;">+233 30 123 4567</a>
+                    </p>
+                </div>
+                
+                <div class="card fade-in-up" style="animation-delay: 0.2s; text-align: center;">
+                    <div class="card-icon">✉️</div>
+                    <h4 class="card-title">Email Us</h4>
+                    <p class="card-description">
+                        General: <a href="mailto:info@brightpathacademy.edu.gh" style="color: var(--gold); font-weight: 600;">info@brightpathacademy.edu.gh</a><br>
+                        Admissions: <a href="mailto:admissions@brightpathacademy.edu.gh" style="color: var(--gold); font-weight: 600;">admissions@brightpathacademy.edu.gh</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Main Contact Section -->
+    <section class="main-contact-section bg-white">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+                
+                <!-- Contact Form -->
+                <div class="fade-in-up">
+                    <h2 style="margin-bottom: 15px;">Send Us a Message</h2>
+                    <p style="color: var(--text-light); margin-bottom: 30px;">
+                        Fill out the form below and we'll get back to you as soon as possible. For urgent matters, please call us directly.
+                    </p>
+                    
+                    <!-- Success Message -->
+                    <div id="contact-success-message" class="success-message">
+                        <strong>✓ Message Sent Successfully!</strong><br>
+                        Thank you for contacting BrightPath Academy. We'll respond to your message within 24 hours.
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <form id="contact-form" class="card" style="padding: 35px;">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Your Name *</label>
+                            <input 
+                                type="text" 
+                                id="contactName" 
+                                name="name" 
+                                class="form-input" 
+                                placeholder="Enter your full name"
+                                required
+                            >
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email Address *</label>
+                            <input 
+                                type="email" 
+                                id="contactEmail" 
+                                name="email" 
+                                class="form-input" 
+                                placeholder="your.email@example.com"
+                                required
+                            >
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject" class="form-label">Subject *</label>
+                            <input 
+                                type="text" 
+                                id="contactSubject" 
+                                name="subject" 
+                                class="form-input" 
+                                placeholder="What is this regarding?"
+                                required
+                            >
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label">Message *</label>
+                            <textarea 
+                                id="contactMessage" 
+                                name="message" 
+                                class="form-textarea" 
+                                placeholder="Write your message here..."
+                                rows="6"
+                                required
+                            ></textarea>
+                            <div class="form-error"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- School Details Card -->
+                <div class="fade-in-up">
+                    <div class="card" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 40px; margin-bottom: 30px;">
+                        <h3 style="color: var(--gold); margin-bottom: 25px;">School Information</h3>
+                        
+                        <div style="margin-bottom: 25px;">
+                            <h5 style="color: var(--white); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                                <span style="font-size: 1.5rem;">📍</span> Address
+                            </h5>
+                            <p style="color: rgba(255, 255, 255, 0.9); padding-left: 35px;">
+                                BrightPath Academy<br>
+                                East Legon, Accra<br>
+                                Ghana
+                            </p>
+                        </div>
+                        
+                        <div style="margin-bottom: 25px;">
+                            <h5 style="color: var(--white); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                                <span style="font-size: 1.5rem;">📞</span> Phone Numbers
+                            </h5>
+                            <p style="color: rgba(255, 255, 255, 0.9); padding-left: 35px;">
+                                Main: +233 30 123 4567<br>
+                                Admissions: +233 30 123 4568<br>
+                                WhatsApp: +233 30 123 4567
+                            </p>
+                        </div>
+                        
+                        <div style="margin-bottom: 25px;">
+                            <h5 style="color: var(--white); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                                <span style="font-size: 1.5rem;">✉️</span> Email Addresses
+                            </h5>
+                            <p style="color: rgba(255, 255, 255, 0.9); padding-left: 35px;">
+                                General: info@brightpathacademy.edu.gh<br>
+                                Admissions: admissions@brightpathacademy.edu.gh
+                            </p>
+                        </div>
+                        
+                        <div>
+                            <h5 style="color: var(--white); margin-bottom: 10px; display: flex; align-items: center; gap: 10px;">
+                                <span style="font-size: 1.5rem;">🕒</span> Office Hours
+                            </h5>
+                            <p style="color: rgba(255, 255, 255, 0.9); padding-left: 35px;">
+                                Monday - Friday: 7:00 AM - 4:00 PM<br>
+                                Saturday: 9:00 AM - 1:00 PM (By Appointment)<br>
+                                Sunday: Closed
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="card" style="padding: 30px; background: var(--gold); color: var(--white); text-align: center;">
+                        <h4 style="color: var(--white); margin-bottom: 15px;">Schedule a Campus Tour</h4>
+                        <p style="color: rgba(255, 255, 255, 0.95); margin-bottom: 20px;">
+                            Experience our facilities and meet our team. Book a personalized campus tour today!
+                        </p>
+                        <a href="admissions.html" class="btn btn-white">Book a Tour</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- Map Section -->
+    <section class="map-section bg-cream">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Find Us on the Map</h2>
+                <p class="section-subtitle">
+                    Located in the heart of East Legon, we're easily accessible from all parts of Accra
+                </p>
+            </div>
+            
+            <!-- Map Placeholder -->
+            <div class="fade-in-up">
+                <div id="map-placeholder" style="width: 100%; height: 450px; background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%); border-radius: var(--radius-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px dashed var(--border-light); position: relative; overflow: hidden;">
+                    
+                    <!-- Decorative Grid Pattern -->
+                    <div style="position: absolute; inset: 0; background-image: repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(11, 31, 58, 0.03) 49px, rgba(11, 31, 58, 0.03) 50px), repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(11, 31, 58, 0.03) 49px, rgba(11, 31, 58, 0.03) 50px);"></div>
+                    
+                    <!-- Map Icon and Text -->
+                    <div style="position: relative; z-index: 2; text-align: center; padding: 40px;">
+                        <div style="font-size: 4rem; margin-bottom: 20px; opacity: 0.4;">🗺️</div>
+                        <h3 style="color: var(--navy); margin-bottom: 10px;">Google Maps Integration</h3>
+                        <p style="color: var(--text-light); max-width: 500px; margin: 0 auto 20px;">
+                            To add a live Google Map, insert your Google Maps embed iframe code here. You can generate this from Google Maps by searching for your location and clicking "Share" → "Embed a map".
+                        </p>
+                        <div style="background: rgba(11, 31, 58, 0.05); padding: 15px; border-radius: var(--radius-md); font-family: monospace; font-size: 0.85rem; color: var(--text-dark); text-align: left; max-width: 600px; margin: 0 auto;">
+                            &lt;iframe src="https://www.google.com/maps/embed?pb=..."<br>
+                            &nbsp;&nbsp;width="100%" height="450" style="border:0;"<br>
+                            &nbsp;&nbsp;allowfullscreen="" loading="lazy"&gt;&lt;/iframe&gt;
+                        </div>
+                        <p style="color: var(--text-light); margin-top: 20px; font-size: 0.9rem;">
+                            <strong>Current Location:</strong> East Legon, Accra, Ghana
+                        </p>
+                    </div>
+                    
+                    <!-- Location Pin Decoration -->
+                    <div style="position: absolute; top: 30%; left: 50%; transform: translate(-50%, -50%); font-size: 3rem; opacity: 0.2; z-index: 1;">
+                        📍
+                    </div>
+                </div>
+                
+                <!-- Alternative: Styled Link to Google Maps -->
+                <div style="text-align: center; margin-top: 20px;">
+                    <a href="https://www.google.com/maps/search/East+Legon+Accra+Ghana" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                        Open in Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Directions Section -->
+    <section class="directions-section bg-white">
+        <div class="container">
+            <div class="section-header fade-in-up">
+                <h2 class="section-title">Getting to BrightPath Academy</h2>
+            </div>
+            
+            <div class="grid grid-2">
+                <div class="card fade-in-up">
+                    <h4 class="card-title">🚗 By Car</h4>
+                    <p class="card-description">
+                        <strong>From Accra Central:</strong> Take Independence Avenue towards Osu, continue to Cantonments, then head to East Legon. Follow signs to East Legon residential area. BrightPath Academy is located near the American House.<br><br>
+                        <strong>Parking:</strong> Ample on-campus parking available for visitors and parents.
+                    </p>
+                </div>
+                
+                <div class="card fade-in-up" style="animation-delay: 0.1s;">
+                    <h4 class="card-title">🚌 By Public Transport</h4>
+                    <p class="card-description">
+                        <strong>Tro-tro:</strong> Take any tro-tro heading to East Legon from Accra Mall or Madina. Alight at East Legon Junction and walk 5 minutes.<br><br>
+                        <strong>Taxi/Uber:</strong> Simply tell the driver "BrightPath Academy, East Legon" or use GPS coordinates for precise location.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="card fade-in-up" style="margin-top: 30px; background: var(--cream); border-left: 4px solid var(--gold);">
+                <p style="margin: 0; color: var(--text-dark);">
+                    <strong>💡 Pro Tip:</strong> If you're visiting for the first time, we recommend calling us at <a href="tel:+233301234567" style="color: var(--gold); font-weight: 600;">+233 30 123 4567</a> when you're nearby, and our staff will guide you to the main entrance.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- CTA Section -->
+    <section class="cta-section" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); padding: 60px 0;">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto;" class="fade-in-up">
+                <h2 style="color: var(--white); margin-bottom: 20px; font-size: 2.5rem;">
+                    Ready to Visit Our Campus?
+                </h2>
+                <p style="color: rgba(255, 255, 255, 0.95); font-size: 1.2rem; margin-bottom: 30px;">
+                    Experience BrightPath Academy firsthand. Schedule a campus tour and discover why we're the preferred choice for families in East Legon and beyond.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="admissions.html" class="btn btn-primary btn-large">Schedule a Tour</a>
+                    <a href="tel:+233301234567" class="btn btn-white btn-large">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- About Section -->
+                <div class="footer-section">
+                    <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
+                        <div class="logo" style="width: 40px; height: 40px; font-size: 1rem;">BP</div>
+                        <h4 style="margin: 0;">BrightPath Academy</h4>
+                    </div>
+                    <p>Excellence in education since 2006. Shaping tomorrow's leaders through academic rigour, character development, and holistic learning.</p>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programmes.html">Programmes</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Programmes -->
+                <div class="footer-section">
+                    <h4>Programmes</h4>
+                    <ul class="footer-links">
+                        <li><a href="programmes.html#early-childhood">Early Childhood</a></li>
+                        <li><a href="programmes.html#primary">Primary School</a></li>
+                        <li><a href="programmes.html#jhs">Junior High School</a></li>
+                        <li><a href="programmes.html#shs">Senior High School</a></li>
+                        <li><a href="programmes.html#stem">STEM Club</a></li>
+                        <li><a href="programmes.html#arts-sports">Arts & Sports</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="footer-section">
+                    <h4>Contact Us</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span>📍</span>
+                            <span>East Legon, Accra, Ghana</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>📞</span>
+                            <span>+233 30 123 4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>✉️</span>
+                            <span>info@brightpathacademy.edu.gh</span>
+                        </div>
+                        <div class="contact-item">
+                            <span>🕒</span>
+                            <span>Mon - Fri: 7:00 AM - 4:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> BrightPath Academy. All rights reserved. | Designed with excellence in mind.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+    
+    <style>
+        /* Contact Page Specific Styles */
+        @media (max-width: 768px) {
+            .main-contact-section .container > div {
+                grid-template-columns: 1fr !important;
+            }
+        }
+    </style>
+</body>
+</html>
