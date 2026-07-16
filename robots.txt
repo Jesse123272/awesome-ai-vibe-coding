@@ -1,0 +1,11 @@
+# BrightPath Academy - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://brightpathacademy.edu.gh/sitemap.xml
+
+# Disallow
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /.vscode/

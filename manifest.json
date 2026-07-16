@@ -1,0 +1,27 @@
+{
+  "name": "BrightPath Academy",
+  "short_name": "BrightPath",
+  "description": "Premier educational institution in East Legon, Accra, Ghana. Excellence in education from Early Childhood to Senior High School.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#0b1f3a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

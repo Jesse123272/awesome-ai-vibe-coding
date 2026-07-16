@@ -1,0 +1,22 @@
+# Development files
+.vscode/
+.DS_Store
+*.log
+*.tmp
+
+# Documentation files (optional - keep or remove based on preference)
+# These are helpful guides but not needed for the live website
+*-GUIDE.md
+*-CHECKLIST.txt
+*-STEPS.txt
+*-SUMMARY.md
+*-WORKAROUNDS.md
+FIXES-APPLIED.md
+FORMS-CONFIGURATION.md
+EMAIL-*.md
+WHERE-TO-CLICK.txt
+test-validation.html
+
+# Keep these documentation files
+!README.md
+!DEPLOYMENT-GUIDE.md

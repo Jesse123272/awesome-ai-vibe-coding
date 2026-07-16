@@ -45,6 +45,13 @@
     --shadow-sm: 0 2px 4px rgba(11, 31, 58, 0.1);
     --shadow-md: 0 4px 12px rgba(11, 31, 58, 0.15);
     --shadow-lg: 0 8px 24px rgba(11, 31, 58, 0.2);
+    --shadow-glow: 0 0 20px rgba(201, 168, 76, 0.3);
+    
+    /* Z-index layers */
+    --z-dropdown: 1000;
+    --z-sticky: 1020;
+    --z-modal: 1040;
+    --z-tooltip: 1060;
 }
 
 html {
@@ -57,6 +64,9 @@ body {
     line-height: 1.6;
     background-color: var(--cream);
     overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
 }
 
 /* Typography */
@@ -142,10 +152,16 @@ section {
 .navbar {
     position: sticky;
     top: 0;
-    z-index: 1000;
+    z-index: var(--z-sticky);
     background: var(--white);
     box-shadow: var(--shadow-md);
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal);
+    backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.98);
+}
+
+.navbar.scrolled {
+    box-shadow: var(--shadow-lg);
 }
 
 .nav-container {
@@ -161,6 +177,11 @@ section {
     display: flex;
     align-items: center;
     gap: var(--spacing-sm);
+    transition: var(--transition-normal);
+}
+
+.logo-section:hover {
+    transform: translateY(-2px);
 }
 
 .logo {
@@ -175,6 +196,13 @@ section {
     font-size: 1.2rem;
     font-weight: 700;
     color: var(--white);
+    transition: var(--transition-normal);
+    box-shadow: var(--shadow-sm);
+}
+
+.logo:hover {
+    transform: rotate(5deg) scale(1.05);
+    box-shadow: var(--shadow-glow);
 }
 
 .school-name {
@@ -197,6 +225,19 @@ section {
     padding: var(--spacing-xs) var(--spacing-sm);
     border-radius: var(--radius-sm);
     transition: var(--transition-normal);
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: var(--transition-normal);
+    transform: translateX(-50%);
 }
 
 .nav-link:hover {
@@ -204,9 +245,17 @@ section {
     background: rgba(201, 168, 76, 0.1);
 }
 
+.nav-link:hover::after {
+    width: 80%;
+}
+
 .nav-link.active {
     color: var(--gold);
     background: rgba(201, 168, 76, 0.15);
+}
+
+.nav-link.active::after {
+    width: 80%;
 }
 
 .menu-toggle {
@@ -238,6 +287,26 @@ section {
     border: 2px solid transparent;
     transition: var(--transition-normal);
     text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
 }
 
 .btn-primary {
@@ -247,10 +316,14 @@ section {
 }
 
 .btn-primary:hover {
-    background: transparent;
-    color: var(--gold);
+    background: #b8964a;
+    border-color: #b8964a;
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
 }
 
 .btn-secondary {
@@ -266,6 +339,10 @@ section {
     box-shadow: var(--shadow-md);
 }
 
+.btn-secondary:active {
+    transform: translateY(0);
+}
+
 .btn-white {
     background: var(--white);
     color: var(--navy);
@@ -276,11 +353,23 @@ section {
     background: transparent;
     color: var(--white);
     border-color: var(--white);
+    transform: translateY(-2px);
+}
+
+.btn-white:active {
+    transform: translateY(0);
 }
 
 .btn-large {
     padding: 16px 36px;
     font-size: 1.1rem;
+}
+
+.btn:disabled,
+.btn.loading {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
 }
 
 /* Cards */
@@ -289,12 +378,31 @@ section {
     border-radius: var(--radius-lg);
     padding: var(--spacing-md);
     box-shadow: var(--shadow-sm);
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--navy));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--transition-normal);
 }
 
 .card:hover {
     transform: translateY(-5px);
     box-shadow: var(--shadow-lg);
+}
+
+.card:hover::after {
+    transform: scaleX(1);
 }
 
 .card-icon {
@@ -308,6 +416,11 @@ section {
     font-size: 1.8rem;
     color: var(--white);
     margin-bottom: var(--spacing-sm);
+    transition: var(--transition-normal);
+}
+
+.card:hover .card-icon {
+    transform: scale(1.1) rotate(5deg);
 }
 
 .card-title {
@@ -352,7 +465,7 @@ section {
     border-radius: var(--radius-md);
     font-family: var(--font-body);
     font-size: 1rem;
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal);
     background: var(--white);
 }
 
@@ -362,6 +475,13 @@ section {
     outline: none;
     border-color: var(--gold);
     box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.1);
+    transform: translateY(-1px);
+}
+
+.form-input:hover:not(:focus),
+.form-textarea:hover:not(:focus),
+.form-select:hover:not(:focus) {
+    border-color: rgba(201, 168, 76, 0.5);
 }
 
 .form-textarea {
@@ -387,18 +507,34 @@ section {
 }
 
 .success-message {
-    background: #4caf50;
+    background: linear-gradient(135deg, #4caf50, #45a049);
     color: var(--white);
     padding: var(--spacing-md);
     border-radius: var(--radius-md);
     margin-bottom: var(--spacing-md);
     text-align: center;
     display: none;
+    box-shadow: var(--shadow-md);
+    border: 2px solid #4caf50;
 }
 
 .success-message.show {
     display: block;
-    animation: slideDown 0.3s ease;
+    animation: slideDownBounce 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+@keyframes slideDownBounce {
+    0% {
+        opacity: 0;
+        transform: translateY(-30px) scale(0.9);
+    }
+    50% {
+        transform: translateY(5px) scale(1.02);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
 }
 
 /* Footer */
@@ -482,20 +618,43 @@ section {
     }
 }
 
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
 .fade-in {
     opacity: 0;
     animation: fadeInUp 0.6s ease forwards;
 }
 
 .fade-in-up {
-    opacity: 0;
-    transform: translateY(30px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), 
+                transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .fade-in-up.visible {
     opacity: 1;
     transform: translateY(0);
+}
+
+.pulse-animation {
+    animation: pulse 2s ease-in-out infinite;
 }
 
 /* Utility Classes */
@@ -518,6 +677,224 @@ section {
 .text-navy { color: var(--navy); }
 .text-gold { color: var(--gold); }
 .text-white { color: var(--white); }
+
+/* Visually Hidden (for screen readers only) */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Skip Link */
+.skip-link:focus {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: var(--gold);
+    color: white;
+    padding: 8px 16px;
+    text-decoration: none;
+    z-index: 10000;
+    border-radius: 0 0 4px 0;
+}
+
+/* Loading States */
+.loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: var(--white);
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Skeleton Loading */
+.skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+}
+
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: var(--gold);
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: var(--shadow-lg);
+    transition: all var(--transition-normal);
+    z-index: var(--z-sticky);
+}
+
+.back-to-top:hover {
+    background: var(--navy);
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-glow);
+}
+
+.back-to-top.show {
+    display: flex;
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 90px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    background: #25D366;
+    color: var(--white);
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+    transition: all var(--transition-normal);
+    z-index: var(--z-sticky);
+    text-decoration: none;
+    animation: slideUp 0.5s ease, pulse-whatsapp 2s ease-in-out infinite;
+}
+
+.whatsapp-float:hover {
+    background: #128C7E;
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+}
+
+.whatsapp-float::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border-radius: 50%;
+    background: #25D366;
+    opacity: 0.4;
+    animation: ping-whatsapp 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes ping-whatsapp {
+    0% {
+        transform: scale(1);
+        opacity: 0.4;
+    }
+    50%, 100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes pulse-whatsapp {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* WhatsApp Icon SVG styling */
+.whatsapp-float svg {
+    position: relative;
+    z-index: 1;
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
+
+/* Selection styling */
+::selection {
+    background: var(--gold);
+    color: var(--white);
+}
+
+::-moz-selection {
+    background: var(--gold);
+    color: var(--white);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--gold);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--navy);
+}
+
+/* Focus visible for accessibility */
+:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 2px;
+}
+
+/* Print styles */
+@media print {
+    .navbar,
+    .footer,
+    .back-to-top,
+    .btn {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        color: black;
+    }
+    
+    .card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        page-break-inside: avoid;
+    }
+}
 
 /* Responsive Design */
 @media (max-width: 992px) {
@@ -606,5 +983,21 @@ section {
         width: 40px;
         height: 40px;
         font-size: 1rem;
+    }
+    
+    .whatsapp-float {
+        bottom: 80px;
+        right: 20px;
+        width: 55px;
+        height: 55px;
+        font-size: 1.8rem;
+    }
+    
+    .back-to-top {
+        bottom: 20px;
+        right: 20px;
+        width: 45px;
+        height: 45px;
+        font-size: 1.3rem;
     }
 }

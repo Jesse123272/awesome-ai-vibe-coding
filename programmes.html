@@ -3,8 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Explore BrightPath Academy's comprehensive programmes from Early Childhood to Senior High School, including STEM, Arts, and Sports.">
+    
+    <!-- Primary Meta Tags -->
     <title>Programmes & Curriculum - BrightPath Academy</title>
+    <meta name="title" content="Programmes & Curriculum - BrightPath Academy">
+    <meta name="description" content="Explore BrightPath Academy's comprehensive programmes: Early Childhood (2-5), Primary (P1-6), JHS, SHS, STEM Club, and Arts & Sports. Quality education tailored to each stage.">
+    <meta name="keywords" content="Early Childhood Ghana, Primary School Accra, JHS programme, SHS tracks, STEM education, Arts Sports programme, East Legon school curriculum">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brightpathacademy.edu.gh/programmes.html">
+    <meta property="og:title" content="Educational Programmes - BrightPath Academy">
+    <meta property="og:description" content="Comprehensive educational pathways from Early Childhood to Senior High School, including STEM and Arts & Sports programmes.">
+    <meta property="og:image" content="https://brightpathacademy.edu.gh/images/programmes-og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://brightpathacademy.edu.gh/programmes.html">
+    <meta name="twitter:title" content="Educational Programmes - BrightPath Academy">
+    <meta name="twitter:description" content="Comprehensive educational pathways from Early Childhood to Senior High School.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://brightpathacademy.edu.gh/programmes.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0b1f3a">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +41,56 @@
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "itemListElement": [
+        {
+          "@type": "Course",
+          "position": 1,
+          "name": "Early Childhood Education",
+          "description": "Play-based learning for children aged 2-5",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "BrightPath Academy"
+          }
+        },
+        {
+          "@type": "Course",
+          "position": 2,
+          "name": "Primary School",
+          "description": "Primary 1-6 following Ghanaian curriculum",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "BrightPath Academy"
+          }
+        },
+        {
+          "@type": "Course",
+          "position": 3,
+          "name": "Junior High School",
+          "description": "JHS 1-3 with BECE preparation",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "BrightPath Academy"
+          }
+        },
+        {
+          "@type": "Course",
+          "position": 4,
+          "name": "Senior High School",
+          "description": "SHS 1-3 with Science, Business, and Arts tracks",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "BrightPath Academy"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 <body>
     
@@ -42,28 +120,66 @@
     </nav>
     
     <!-- Page Header -->
-    <section class="page-header" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 80px 0 60px; text-align: center;">
+    <header class="page-header" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 80px 0 60px; text-align: center;">
         <div class="container">
             <h1 class="fade-in-up" style="color: var(--white); margin-bottom: 15px;">Our Programmes & Curriculum</h1>
             <p class="fade-in-up" style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
                 Comprehensive educational pathways from Early Childhood to Senior High School, designed to nurture every stage of development.
             </p>
         </div>
-    </section>
+    </header>
+    
+    <!-- Programme Quick Navigation -->
+    <nav class="programme-nav" style="background: var(--white); border-bottom: 2px solid var(--border-light); position: sticky; top: 70px; z-index: 100; box-shadow: var(--shadow-sm);" aria-label="Programme navigation">
+        <div class="container">
+            <ul style="display: flex; justify-content: center; flex-wrap: wrap; list-style: none; padding: var(--spacing-sm) 0; gap: var(--spacing-sm); margin: 0;">
+                <li><a href="#early-childhood" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">Early Childhood</a></li>
+                <li><a href="#primary" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">Primary</a></li>
+                <li><a href="#jhs" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">JHS</a></li>
+                <li><a href="#shs" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">SHS</a></li>
+                <li><a href="#stem" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">STEM</a></li>
+                <li><a href="#arts-sports" class="programme-nav-link" style="padding: 8px 16px; border-radius: var(--radius-sm); color: var(--navy); font-weight: 500; transition: var(--transition-normal); display: inline-block;">Arts & Sports</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <style>
+        .programme-nav-link:hover {
+            background: rgba(201, 168, 76, 0.1);
+            color: var(--gold);
+        }
+        
+        .programme-nav-link.active {
+            background: var(--gold);
+            color: var(--white);
+        }
+        
+        @media (max-width: 768px) {
+            .programme-nav {
+                top: 60px;
+            }
+            .programme-nav ul {
+                justify-content: flex-start;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                padding-bottom: 8px;
+            }
+        }
+    </style>
 
     
     <!-- Early Childhood Section -->
-    <section id="early-childhood" class="programme-section bg-cream">
+    <article id="early-childhood" class="programme-section bg-cream">
         <div class="container">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
                 <div class="fade-in-up">
-                    <div style="display: inline-block; background: var(--gold); color: var(--white); padding: 8px 20px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; margin-bottom: 15px;">AGES 2-5</div>
-                    <h2 style="margin-bottom: 20px;">🧸 Early Childhood Education</h2>
+                    <div style="display: inline-block; background: var(--gold); color: var(--white); padding: 8px 20px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; margin-bottom: 15px;" role="status">AGES 2-5</div>
+                    <h2 style="margin-bottom: 20px;"><span role="img" aria-label="Teddy bear">🧸</span> Early Childhood Education</h2>
                     <p style="margin-bottom: 20px; font-size: 1.1rem; color: var(--text-light);">
                         Our Early Childhood programme provides a nurturing, play-based learning environment where young minds begin their educational journey with joy and curiosity.
                     </p>
                     <div style="background: var(--white); padding: 25px; border-radius: var(--radius-lg); margin-bottom: 20px;">
-                        <h4 style="margin-bottom: 15px;">Key Features:</h4>
+                        <h3 style="margin-bottom: 15px; font-size: 1.3rem;">Key Features:</h3>
                         <ul style="list-style: none; padding: 0;">
                             <li style="padding: 8px 0; display: flex; align-items: start; gap: 10px;">
                                 <span style="color: var(--gold); font-size: 1.2rem;">✓</span>
@@ -87,10 +203,10 @@
                             </li>
                         </ul>
                     </div>
-                    <a href="admissions.html" class="btn btn-primary">Enroll Your Child</a>
+                    <a href="admissions.html" class="btn btn-primary" aria-label="Enroll your child in Early Childhood programme">Enroll Your Child</a>
                 </div>
-                <div class="card fade-in-up" style="background: linear-gradient(135deg, var(--navy), #1a3a5c); color: var(--white); padding: 40px;">
-                    <h4 style="color: var(--gold); margin-bottom: 20px;">Curriculum Highlights</h4>
+                <aside class="card fade-in-up" style="background: linear-gradient(135deg, var(--navy), #1a3a5c); color: var(--white); padding: 40px;" aria-labelledby="ec-curriculum-heading">
+                    <h3 id="ec-curriculum-heading" style="color: var(--gold); margin-bottom: 20px;">Curriculum Highlights</h3>
                     <div style="display: flex; flex-direction: column; gap: 15px;">
                         <div>📚 <strong>Language Development:</strong> Phonics, storytelling, vocabulary building</div>
                         <div>🔢 <strong>Early Mathematics:</strong> Numbers, shapes, patterns, counting</div>
@@ -99,10 +215,10 @@
                         <div>🏃 <strong>Physical Development:</strong> Motor skills, outdoor play</div>
                         <div>🤝 <strong>Social Skills:</strong> Sharing, cooperation, emotional awareness</div>
                     </div>
-                </div>
+                </aside>
             </div>
         </div>
-    </section>
+    </article>
 
     
     <!-- Primary School Section -->
@@ -482,7 +598,19 @@
     </footer>
     
     <!-- JavaScript -->
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/233301234567?text=Hello%20BrightPath%20Academy!%20I%20would%20like%20to%20inquire%20about%20admissions." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat with us on WhatsApp"
+       title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
     
     <style>
         /* Programme Page Specific Styles */

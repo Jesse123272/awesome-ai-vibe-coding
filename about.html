@@ -3,8 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn about BrightPath Academy - our history, mission, values, and the dedicated team shaping futures in East Legon, Accra, Ghana.">
+    
+    <!-- Primary Meta Tags -->
     <title>About Us - BrightPath Academy | Our Story & Mission</title>
+    <meta name="title" content="About Us - BrightPath Academy | Our Story & Mission">
+    <meta name="description" content="Learn about BrightPath Academy's history since 2006, our mission, core values, and dedicated leadership team shaping futures in East Legon, Accra, Ghana.">
+    <meta name="keywords" content="BrightPath Academy history, school mission, educational values, Ghana school, East Legon academy, school leadership team">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://brightpathacademy.edu.gh/about.html">
+    <meta property="og:title" content="About BrightPath Academy - Our Story & Mission">
+    <meta property="og:description" content="Founded in 2006, BrightPath Academy has grown into East Legon's most respected educational institution with 1,400+ students.">
+    <meta property="og:image" content="https://brightpathacademy.edu.gh/images/about-og-image.jpg">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://brightpathacademy.edu.gh/about.html">
+    <meta name="twitter:title" content="About BrightPath Academy - Our Story & Mission">
+    <meta name="twitter:description" content="Founded in 2006, BrightPath Academy has grown into East Legon's most respected educational institution.">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://brightpathacademy.edu.gh/about.html">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0b1f3a">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +41,30 @@
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AboutPage",
+      "mainEntity": {
+        "@type": "EducationalOrganization",
+        "name": "BrightPath Academy",
+        "foundingDate": "2006",
+        "founder": {
+          "@type": "Person",
+          "name": "Dr. Nana Asante"
+        },
+        "mission": "To provide exceptional, holistic education that empowers students to achieve academic excellence, develop strong character, and become innovative leaders.",
+        "numberOfEmployees": 85,
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "East Legon, Accra",
+          "addressCountry": "GH"
+        }
+      }
+    }
+    </script>
 </head>
 <body>
     
@@ -42,17 +94,17 @@
     </nav>
     
     <!-- Page Header -->
-    <section class="page-header" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 80px 0 60px; text-align: center;">
+    <header class="page-header" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white); padding: 80px 0 60px; text-align: center;">
         <div class="container">
             <h1 class="fade-in-up" style="color: var(--white); margin-bottom: 15px;">About BrightPath Academy</h1>
             <p class="fade-in-up" style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
                 Two decades of educational excellence in the heart of East Legon, shaping minds and building futures.
             </p>
         </div>
-    </section>
+    </header>
     
     <!-- Our Story Section -->
-    <section class="our-story bg-cream">
+    <article class="our-story bg-cream" id="main-content">
         <div class="container">
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
                 <div class="fade-in-up">
@@ -71,8 +123,8 @@
                     </p>
                 </div>
                 
-                <div class="fade-in-up" style="background: var(--gold); border-radius: var(--radius-lg); padding: 40px; color: var(--white);">
-                    <h3 style="color: var(--white); margin-bottom: 30px; text-align: center;">Our Milestones</h3>
+                <aside class="fade-in-up" style="background: var(--gold); border-radius: var(--radius-lg); padding: 40px; color: var(--white);" aria-labelledby="milestones-heading">
+                    <h3 id="milestones-heading" style="color: var(--white); margin-bottom: 30px; text-align: center;">Our Milestones</h3>
                     <div style="display: flex; flex-direction: column; gap: 25px;">
                         <div style="display: flex; align-items: start; gap: 15px;">
                             <div style="min-width: 60px; font-size: 1.5rem; font-weight: 700; font-family: var(--font-heading);">2006</div>
@@ -105,220 +157,220 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </aside>
             </div>
         </div>
-    </section>
+    </article>
     
     <!-- Mission & Vision Section -->
-    <section class="mission-vision bg-white">
+    <section class="mission-vision bg-white" aria-labelledby="mission-vision-heading">
         <div class="container">
             <div class="grid grid-2">
-                <div class="card fade-in-up" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white);">
-                    <div style="font-size: 3rem; margin-bottom: 20px;">🎯</div>
-                    <h3 style="color: var(--white); margin-bottom: 20px;">Our Mission</h3>
+                <article class="card fade-in-up" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white);">
+                    <div style="font-size: 3rem; margin-bottom: 20px;" role="img" aria-label="Target icon">🎯</div>
+                    <h2 style="color: var(--white); margin-bottom: 20px;">Our Mission</h2>
                     <p style="color: rgba(255, 255, 255, 0.95); font-size: 1.1rem; line-height: 1.8;">
                         To provide exceptional, holistic education that empowers students to achieve academic excellence, develop strong character, and become innovative leaders who contribute positively to their communities and the world.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="background: linear-gradient(135deg, var(--gold) 0%, #d4b55e 100%); color: var(--white);">
-                    <div style="font-size: 3rem; margin-bottom: 20px;">🌍</div>
-                    <h3 style="color: var(--white); margin-bottom: 20px;">Our Vision</h3>
+                <article class="card fade-in-up" style="background: linear-gradient(135deg, var(--gold) 0%, #d4b55e 100%); color: var(--white);">
+                    <div style="font-size: 3rem; margin-bottom: 20px;" role="img" aria-label="Globe icon">🌍</div>
+                    <h2 style="color: var(--white); margin-bottom: 20px;">Our Vision</h2>
                     <p style="color: rgba(255, 255, 255, 0.95); font-size: 1.1rem; line-height: 1.8;">
                         To be Ghana's leading educational institution, recognized internationally for academic excellence, character development, and innovation, producing graduates who are confident, compassionate, and equipped to thrive in a global society.
                     </p>
-                </div>
+                </article>
             </div>
         </div>
     </section>
     
     <!-- Core Values Section -->
-    <section class="core-values bg-cream">
+    <section class="core-values bg-cream" aria-labelledby="core-values-heading">
         <div class="container">
             <div class="section-header fade-in-up">
-                <h2 class="section-title">Our Core Values</h2>
+                <h2 id="core-values-heading" class="section-title">Our Core Values</h2>
                 <p class="section-subtitle">
                     The principles that guide everything we do at BrightPath Academy
                 </p>
             </div>
             
             <div class="grid grid-3">
-                <div class="card fade-in-up">
-                    <div class="card-icon">💎</div>
-                    <h4 class="card-title">Excellence</h4>
+                <article class="card fade-in-up">
+                    <div class="card-icon" role="img" aria-label="Diamond icon">💎</div>
+                    <h3 class="card-title">Excellence</h3>
                     <p class="card-description">
                         We pursue the highest standards in academics, character, and all endeavors, encouraging students and staff to always give their best.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.1s;">
-                    <div class="card-icon">🤝</div>
-                    <h4 class="card-title">Integrity</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="card-icon" role="img" aria-label="Handshake icon">🤝</div>
+                    <h3 class="card-title">Integrity</h3>
                     <p class="card-description">
                         We uphold honesty, transparency, and ethical behavior in all interactions, building trust within our school community.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.2s;">
-                    <div class="card-icon">❤️</div>
-                    <h4 class="card-title">Compassion</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="card-icon" role="img" aria-label="Heart icon">❤️</div>
+                    <h3 class="card-title">Compassion</h3>
                     <p class="card-description">
                         We foster empathy, kindness, and respect for all, creating a nurturing environment where everyone feels valued and supported.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.3s;">
-                    <div class="card-icon">💡</div>
-                    <h4 class="card-title">Innovation</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="card-icon" role="img" aria-label="Light bulb icon">💡</div>
+                    <h3 class="card-title">Innovation</h3>
                     <p class="card-description">
                         We embrace creativity and forward-thinking, encouraging students to think critically, solve problems, and explore new ideas.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.4s;">
-                    <div class="card-icon">🌟</div>
-                    <h4 class="card-title">Leadership</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="card-icon" role="img" aria-label="Star icon">🌟</div>
+                    <h3 class="card-title">Leadership</h3>
                     <p class="card-description">
                         We develop confident, responsible leaders who take initiative, inspire others, and make positive contributions to society.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.5s;">
-                    <div class="card-icon">🌱</div>
-                    <h4 class="card-title">Growth</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.5s;">
+                    <div class="card-icon" role="img" aria-label="Seedling icon">🌱</div>
+                    <h3 class="card-title">Growth</h3>
                     <p class="card-description">
                         We believe in continuous learning and improvement, fostering a growth mindset in students, staff, and the entire community.
                     </p>
-                </div>
+                </article>
             </div>
         </div>
     </section>
     
     <!-- Leadership Team Section -->
-    <section class="leadership-team bg-white">
+    <section class="leadership-team bg-white" aria-labelledby="leadership-heading">
         <div class="container">
             <div class="section-header fade-in-up">
-                <h2 class="section-title">Our Leadership Team</h2>
+                <h2 id="leadership-heading" class="section-title">Our Leadership Team</h2>
                 <p class="section-subtitle">
                     Meet the dedicated professionals guiding BrightPath Academy's mission
                 </p>
             </div>
             
             <div class="grid grid-3">
-                <div class="card fade-in-up" style="text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">DN</div>
-                    <h4 class="card-title">Dr. Nana Asante</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Headmaster</p>
+                <article class="card fade-in-up" style="text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Dr. Nana Asante profile picture">DN</div>
+                    <h3 class="card-title" itemprop="name">Dr. Nana Asante</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Headmaster</p>
                     <p class="card-description">
                         Ed.D in Educational Leadership. 25 years of experience in educational administration. Passionate about holistic student development.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.1s; text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">EA</div>
-                    <h4 class="card-title">Mrs. Esi Addo</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Deputy Headmistress</p>
+                <article class="card fade-in-up" style="animation-delay: 0.1s; text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Mrs. Esi Addo profile picture">EA</div>
+                    <h3 class="card-title" itemprop="name">Mrs. Esi Addo</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Deputy Headmistress</p>
                     <p class="card-description">
                         M.Ed in Curriculum & Instruction. 18 years in education. Specializes in innovative teaching methodologies and student engagement.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.2s; text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">KO</div>
-                    <h4 class="card-title">Mr. Kofi Owusu</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Academic Director</p>
+                <article class="card fade-in-up" style="animation-delay: 0.2s; text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Mr. Kofi Owusu profile picture">KO</div>
+                    <h3 class="card-title" itemprop="name">Mr. Kofi Owusu</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Academic Director</p>
                     <p class="card-description">
                         M.Sc in Mathematics Education. 15 years teaching experience. Committed to academic excellence and student achievement.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.3s; text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">AM</div>
-                    <h4 class="card-title">Dr. Akua Mensah</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Head of Early Years</p>
+                <article class="card fade-in-up" style="animation-delay: 0.3s; text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Dr. Akua Mensah profile picture">AM</div>
+                    <h3 class="card-title" itemprop="name">Dr. Akua Mensah</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Head of Early Years</p>
                     <p class="card-description">
                         Ph.D in Early Childhood Education. Expert in play-based learning and child development. 12 years in early education.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.4s; text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">YB</div>
-                    <h4 class="card-title">Mr. Yaw Boateng</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Director of Operations</p>
+                <article class="card fade-in-up" style="animation-delay: 0.4s; text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Mr. Yaw Boateng profile picture">YB</div>
+                    <h3 class="card-title" itemprop="name">Mr. Yaw Boateng</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Director of Operations</p>
                     <p class="card-description">
                         MBA in Operations Management. Ensures smooth daily operations and maintains our world-class facilities and resources.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.5s; text-align: center;">
-                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);">AA</div>
-                    <h4 class="card-title">Mrs. Abena Afriyie</h4>
-                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;">Guidance Counselor</p>
+                <article class="card fade-in-up" style="animation-delay: 0.5s; text-align: center;" itemscope itemtype="https://schema.org/Person">
+                    <div style="width: 120px; height: 120px; background: linear-gradient(135deg, var(--navy), var(--gold)); border-radius: 50%; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: var(--white); font-size: 2.5rem; font-weight: 700; font-family: var(--font-heading);" role="img" aria-label="Mrs. Abena Afriyie profile picture">AA</div>
+                    <h3 class="card-title" itemprop="name">Mrs. Abena Afriyie</h3>
+                    <p style="color: var(--gold); font-weight: 600; margin-bottom: 10px;" itemprop="jobTitle">Guidance Counselor</p>
                     <p class="card-description">
                         M.A in Counseling Psychology. 10 years supporting student wellbeing. Dedicated to the emotional and social development of students.
                     </p>
-                </div>
+                </article>
             </div>
         </div>
     </section>
     
     <!-- Why Choose Us Section -->
-    <section class="why-choose" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white);">
+    <section class="why-choose" style="background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%); color: var(--white);" aria-labelledby="why-choose-heading">
         <div class="container">
             <div class="section-header fade-in-up">
-                <h2 class="section-title" style="color: var(--white);">Why Families Choose BrightPath</h2>
+                <h2 id="why-choose-heading" class="section-title" style="color: var(--white);">Why Families Choose BrightPath</h2>
                 <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.8);">
                     What sets us apart as East Legon's premier educational institution
                 </p>
             </div>
             
             <div class="grid grid-2">
-                <div class="card fade-in-up" style="background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Proven Academic Excellence</h4>
+                <article class="card fade-in-up" style="background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Proven Academic Excellence</h3>
                     <p class="card-description">
                         98% WASSCE pass rate with multiple students gaining admission to top universities in Ghana and abroad.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.1s; background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Experienced Faculty</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.1s; background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Experienced Faculty</h3>
                     <p class="card-description">
                         85+ highly qualified teachers with advanced degrees and years of teaching experience, committed to student success.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.2s; background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Modern Facilities</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.2s; background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Modern Facilities</h3>
                     <p class="card-description">
                         State-of-the-art classrooms, science labs, computer labs, library, sports facilities, and STEM innovation center.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.3s; background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Holistic Development</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.3s; background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Holistic Development</h3>
                     <p class="card-description">
                         Balanced focus on academics, character, sports, arts, and leadership through diverse programmes and activities.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.4s; background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Safe Environment</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.4s; background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Safe Environment</h3>
                     <p class="card-description">
                         Secure, nurturing campus with dedicated staff ensuring the physical and emotional wellbeing of every student.
                     </p>
-                </div>
+                </article>
                 
-                <div class="card fade-in-up" style="animation-delay: 0.5s; background: rgba(255, 255, 255, 0.95);">
-                    <h4 class="card-title">✓ Strong Community</h4>
+                <article class="card fade-in-up" style="animation-delay: 0.5s; background: rgba(255, 255, 255, 0.95);">
+                    <h3 class="card-title">✓ Strong Community</h3>
                     <p class="card-description">
                         Active parent-teacher partnership and vibrant alumni network supporting student growth and school development.
                     </p>
-                </div>
+                </article>
             </div>
             
             <div style="text-align: center; margin-top: 50px;" class="fade-in-up">
-                <a href="admissions.html" class="btn btn-primary btn-large">Join Our Community</a>
+                <a href="admissions.html" class="btn btn-primary btn-large" aria-label="Join BrightPath Academy community">Join Our Community</a>
             </div>
         </div>
     </section>
@@ -392,7 +444,19 @@
     </footer>
     
     <!-- JavaScript -->
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
+    
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/233301234567?text=Hello%20BrightPath%20Academy!%20I%20would%20like%20to%20inquire%20about%20admissions." 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat with us on WhatsApp"
+       title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
     
     <style>
         /* About Page Specific Styles */
