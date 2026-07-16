@@ -1,0 +1,246 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║          RENAME REPOSITORY - SUPER QUICK GUIDE                   ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+
+═══════════════════════════════════════════════════════════════════
+                    WHY RENAME?
+═══════════════════════════════════════════════════════════════════
+
+BEFORE:
+  Repository: awesome-ai-vibe-coding
+  URL: jesse123272.github.io/awesome-ai-vibe-coding
+  ❌ Generic, hard to remember
+
+AFTER:
+  Repository: BrightPath-Academy
+  URL: jesse123272.github.io/BrightPath-Academy
+  ✅ Professional, clear, memorable!
+
+
+═══════════════════════════════════════════════════════════════════
+                    5 QUICK STEPS
+═══════════════════════════════════════════════════════════════════
+
+Step 1: Go to Repository
+─────────────────────────
+☐ Open: https://github.com/Jesse123272/awesome-ai-vibe-coding
+
+
+Step 2: Open Settings
+─────────────────────
+☐ Click "Settings" tab (top-right)
+
+
+Step 3: Find Repository Name
+─────────────────────────────
+☐ At the top, find "Repository name" section
+☐ See text box with: awesome-ai-vibe-coding
+
+
+Step 4: Change Name
+───────────────────
+☐ Click in the text box
+☐ Delete: awesome-ai-vibe-coding
+☐ Type: BrightPath-Academy
+☐ Click "Rename" button
+
+
+Step 5: Update Local Git
+─────────────────────────
+☐ Open PowerShell
+☐ Run these commands:
+
+   cd "D:\Kiro Projects"
+   git remote set-url origin https://github.com/Jesse123272/BrightPath-Academy.git
+   git remote -v
+
+✅ DONE!
+
+
+═══════════════════════════════════════════════════════════════════
+                    VISUAL GUIDE
+═══════════════════════════════════════════════════════════════════
+
+In GitHub Settings, you'll see:
+
+┌────────────────────────────────────────────────────────────────┐
+│  Repository name                                               │
+│                                                                │
+│  ┌──────────────────────────────────────────────────────────┐ │
+│  │ awesome-ai-vibe-coding                                   │ │  ← DELETE THIS
+│  └──────────────────────────────────────────────────────────┘ │
+│                                                                │
+│  ⚠️  Renaming has these effects...                            │
+│                                                                │
+│  [Rename]                                                      │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
+
+Change to:
+
+┌────────────────────────────────────────────────────────────────┐
+│  Repository name                                               │
+│                                                                │
+│  ┌──────────────────────────────────────────────────────────┐ │
+│  │ BrightPath-Academy                                       │ │  ← TYPE THIS
+│  └──────────────────────────────────────────────────────────┘ │
+│                                                                │
+│  ⚠️  Renaming has these effects...                            │
+│                                                                │
+│  [Rename]  ← Click this                                        │
+│                                                                │
+└────────────────────────────────────────────────────────────────┘
+
+
+═══════════════════════════════════════════════════════════════════
+                    NEW URLS
+═══════════════════════════════════════════════════════════════════
+
+After renaming:
+
+Repository URL:
+https://github.com/Jesse123272/BrightPath-Academy
+
+Website URL (GitHub Pages):
+https://jesse123272.github.io/BrightPath-Academy
+
+
+═══════════════════════════════════════════════════════════════════
+                    IMPORTANT NOTES
+═══════════════════════════════════════════════════════════════════
+
+✓ Old URLs automatically redirect to new URLs
+✓ GitHub Pages URL changes instantly
+✓ Must update local Git remote (see command above)
+✓ No spaces allowed (use hyphens)
+✓ Capitalization matters for appearance
+
+
+═══════════════════════════════════════════════════════════════════
+                    NAMING OPTIONS
+═══════════════════════════════════════════════════════════════════
+
+Good choices:
+  ✅ BrightPath-Academy         (Recommended!)
+  ✅ brightpath-academy         (lowercase)
+  ✅ BrightPathAcademy          (no hyphen)
+
+Bad choices:
+  ❌ Bright Path Academy        (spaces not allowed)
+  ❌ bright_path_academy        (underscores work but ugly)
+
+
+═══════════════════════════════════════════════════════════════════
+                    AFTER RENAMING
+═══════════════════════════════════════════════════════════════════
+
+Update your local Git:
+─────────────────────
+cd "D:\Kiro Projects"
+git remote set-url origin https://github.com/Jesse123272/BrightPath-Academy.git
+
+Verify it worked:
+────────────────
+git remote -v
+
+Should show:
+origin  https://github.com/Jesse123272/BrightPath-Academy.git (fetch)
+origin  https://github.com/Jesse123272/BrightPath-Academy.git (push)
+
+
+═══════════════════════════════════════════════════════════════════
+                    CHECKLIST
+═══════════════════════════════════════════════════════════════════
+
+☐ Opened GitHub repository
+☐ Clicked "Settings"
+☐ Found "Repository name" section
+☐ Changed name to: BrightPath-Academy
+☐ Clicked "Rename"
+☐ Ran git remote set-url command
+☐ Verified new URL works
+
+✅ ALL DONE!
+
+
+═══════════════════════════════════════════════════════════════════
+                    URL CHANGES
+═══════════════════════════════════════════════════════════════════
+
+BEFORE:
+───────
+Repo:    github.com/Jesse123272/awesome-ai-vibe-coding
+Website: jesse123272.github.io/awesome-ai-vibe-coding
+
+AFTER:
+──────
+Repo:    github.com/Jesse123272/BrightPath-Academy
+Website: jesse123272.github.io/BrightPath-Academy
+
+Much better! ✅
+
+
+═══════════════════════════════════════════════════════════════════
+                    SHARE NEW URL
+═══════════════════════════════════════════════════════════════════
+
+Once renamed, share:
+
+📱 Social Media:
+   "Visit BrightPath Academy online:
+   https://jesse123272.github.io/BrightPath-Academy"
+
+📧 Email Signature:
+   "BrightPath Academy | East Legon, Accra
+   🌐 jesse123272.github.io/BrightPath-Academy"
+
+🎓 Business Cards:
+   "Website: jesse123272.github.io/BrightPath-Academy"
+
+
+═══════════════════════════════════════════════════════════════════
+                    TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════════
+
+❌ Can't find Settings tab?
+   → Make sure you're logged into GitHub
+   → Must be the repository owner
+
+❌ Name already taken?
+   → Try: BrightPathAcademy (no hyphen)
+   → Or: BrightPath-Academy-Ghana
+
+❌ Git push fails after rename?
+   → Run: git remote set-url origin [NEW_URL]
+   → Then: git push origin master
+
+
+═══════════════════════════════════════════════════════════════════
+                    TIME & DIFFICULTY
+═══════════════════════════════════════════════════════════════════
+
+⏱️  Time: 2 minutes
+🎯 Difficulty: Easy
+💰 Cost: FREE
+✅ Result: Professional repository name!
+
+
+═══════════════════════════════════════════════════════════════════
+                    SUMMARY
+═══════════════════════════════════════════════════════════════════
+
+1. GitHub → Settings
+2. Repository name → BrightPath-Academy
+3. Click Rename
+4. Update local Git remote
+5. Done! ✅
+
+
+═══════════════════════════════════════════════════════════════════
+
+           🚀 GO RENAME YOUR REPOSITORY NOW! 🚀
+
+═══════════════════════════════════════════════════════════════════
