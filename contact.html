@@ -74,7 +74,7 @@
     <nav class="navbar">
         <div class="nav-container">
             <div class="logo-section">
-                <div class="logo">BP</div>
+                <div class="logo"><img src="logo.svg" alt="BrightPath Academy Logo"></div>
                 <div class="school-name">BrightPath Academy</div>
             </div>
             
@@ -305,41 +305,48 @@
                 </p>
             </div>
             
-            <!-- Map Placeholder -->
+            <!-- Google Maps Embed -->
             <div class="fade-in-up">
-                <div id="map-placeholder" style="width: 100%; height: 450px; background: linear-gradient(135deg, #e0e0e0 0%, #f5f5f5 100%); border-radius: var(--radius-lg); display: flex; flex-direction: column; align-items: center; justify-content: center; border: 2px dashed var(--border-light); position: relative; overflow: hidden;">
-                    
-                    <!-- Decorative Grid Pattern -->
-                    <div style="position: absolute; inset: 0; background-image: repeating-linear-gradient(0deg, transparent, transparent 49px, rgba(11, 31, 58, 0.03) 49px, rgba(11, 31, 58, 0.03) 50px), repeating-linear-gradient(90deg, transparent, transparent 49px, rgba(11, 31, 58, 0.03) 49px, rgba(11, 31, 58, 0.03) 50px);"></div>
-                    
-                    <!-- Map Icon and Text -->
-                    <div style="position: relative; z-index: 2; text-align: center; padding: 40px;">
-                        <div style="font-size: 4rem; margin-bottom: 20px; opacity: 0.4;">🗺️</div>
-                        <h3 style="color: var(--navy); margin-bottom: 10px;">Google Maps Integration</h3>
-                        <p style="color: var(--text-light); max-width: 500px; margin: 0 auto 20px;">
-                            To add a live Google Map, insert your Google Maps embed iframe code here. You can generate this from Google Maps by searching for your location and clicking "Share" → "Embed a map".
-                        </p>
-                        <div style="background: rgba(11, 31, 58, 0.05); padding: 15px; border-radius: var(--radius-md); font-family: monospace; font-size: 0.85rem; color: var(--text-dark); text-align: left; max-width: 600px; margin: 0 auto;">
-                            &lt;iframe src="https://www.google.com/maps/embed?pb=..."<br>
-                            &nbsp;&nbsp;width="100%" height="450" style="border:0;"<br>
-                            &nbsp;&nbsp;allowfullscreen="" loading="lazy"&gt;&lt;/iframe&gt;
-                        </div>
-                        <p style="color: var(--text-light); margin-top: 20px; font-size: 0.9rem;">
-                            <strong>Current Location:</strong> East Legon, Accra, Ghana
-                        </p>
-                    </div>
-                    
-                    <!-- Location Pin Decoration -->
-                    <div style="position: absolute; top: 30%; left: 50%; transform: translate(-50%, -50%); font-size: 3rem; opacity: 0.2; z-index: 1;">
-                        📍
-                    </div>
+                <div style="border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg); border: 3px solid var(--gold);">
+                    <!-- Embedded Google Map for East Legon, Accra -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.8087489285753!2d-0.1497!3d5.6505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf9084b2b7a773%3A0xbed14ed8650e2dd3!2sEast%20Legon%2C%20Accra!5e0!3m2!1sen!2sgh!4v1234567890123!5m2!1sen!2sgh"
+                        width="100%" 
+                        height="450" 
+                        style="border:0; display: block;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="BrightPath Academy Location Map">
+                    </iframe>
                 </div>
                 
-                <!-- Alternative: Styled Link to Google Maps -->
-                <div style="text-align: center; margin-top: 20px;">
-                    <a href="https://www.google.com/maps/search/East+Legon+Accra+Ghana" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                        Open in Google Maps
-                    </a>
+                <!-- GPS Address and Directions -->
+                <div class="card" style="margin-top: 25px; background: linear-gradient(135deg, var(--gold), #d4b55e); color: var(--white); text-align: center; padding: 30px;">
+                    <h4 style="color: var(--white); margin-bottom: 15px; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                        <span style="font-size: 1.8rem;">📍</span> GPS Address
+                    </h4>
+                    <p style="font-size: 1.3rem; font-weight: 600; margin-bottom: 20px; color: var(--white); font-family: monospace; letter-spacing: 1px;">
+                        GA-033-4567
+                    </p>
+                    <p style="color: rgba(255, 255, 255, 0.95); margin-bottom: 25px; font-size: 1.05rem;">
+                        Use this GPS code in your navigation app for precise directions to our campus
+                    </p>
+                    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                        <a href="https://www.google.com/maps/search/East+Legon+Accra+Ghana/@5.6505,-0.1497,15z" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="btn btn-white">
+                            🗺️ Open in Google Maps
+                        </a>
+                        <a href="https://ul.waze.com/ul?q=East%20Legon%20Accra%20Ghana&navigate=yes" 
+                           target="_blank" 
+                           rel="noopener noreferrer" 
+                           class="btn btn-secondary" 
+                           style="background: transparent; border-color: var(--white); color: var(--white);">
+                            🚗 Open in Waze
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -404,7 +411,7 @@
                 <!-- About Section -->
                 <div class="footer-section">
                     <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px;">
-                        <div class="logo" style="width: 40px; height: 40px; font-size: 1rem;">BP</div>
+                        <div class="logo" style="width: 40px; height: 40px;" role="img" aria-label="BrightPath Academy logo"><img src="logo.svg" alt="BP" style="width: 100%; height: 100%;"></div>
                         <h4 style="margin: 0;">BrightPath Academy</h4>
                     </div>
                     <p>Excellence in education since 2006. Shaping tomorrow's leaders through academic rigour, character development, and holistic learning.</p>
